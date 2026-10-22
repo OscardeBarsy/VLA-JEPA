@@ -1,0 +1,13 @@
+Loading lerobot/VLA-JEPA-LIBERO (735d9f692981e286ade093b5046627eda876e5d0) on CPU first.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/625 [00:00<?, ?it/s]Loading weights:  11%|█         | 70/625 [00:00<00:01, 505.97it/s]Loading weights:  19%|█▉        | 121/625 [00:00<00:03, 162.43it/s]Loading weights:  24%|██▎       | 148/625 [00:00<00:03, 141.59it/s]Loading weights:  51%|█████     | 319/625 [00:01<00:00, 412.16it/s]Loading weights:  86%|████████▌ | 538/625 [00:01<00:00, 763.62it/s]Loading weights: 100%|██████████| 625/625 [00:01<00:00, 561.27it/s]
+Traceback (most recent call last):
+  File "/home/oscb/VLA-JEPA/src/vla_jepa/eval_comparison.py", line 339, in main
+    result = benchmark(args.worker, args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/oscb/VLA-JEPA/src/vla_jepa/eval_comparison.py", line 181, in benchmark
+    check_loaded_keys(model_name, missing, unexpected)
+  File "/home/oscb/VLA-JEPA/src/vla_jepa/eval_comparison.py", line 94, in check_loaded_keys
+    raise RuntimeError(
+RuntimeError: Checkpoint does not fully match the inference policy; refusing to benchmark partially initialized weights. Missing: []; unexpected: ['model.qwen.model.model.language_model.embed_tokens.weight']

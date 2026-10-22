@@ -1,0 +1,93 @@
+{
+  "model": "vla_jepa",
+  "status": "ok",
+  "checkpoint": "lerobot/VLA-JEPA-LIBERO",
+  "checkpoint_revision": "735d9f692981e286ade093b5046627eda876e5d0",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "gpu_total_gib": 15.9915771484375,
+  "gpu_free_before_load_gib": 14.6806640625,
+  "cuda_runtime": "13.0",
+  "device": "cuda:0",
+  "batch_size": 1,
+  "runs": 5,
+  "warmup": 5,
+  "seed": 42,
+  "task": "Pick up the red cube and place it in the bowl.",
+  "precision": "BF16 autocast; native mixed parameter dtypes",
+  "parameter_counts_by_dtype": {
+    "torch.bfloat16": 2127532032,
+    "torch.float32": 155182343
+  },
+  "parameters_loaded": 2282714375,
+  "input_shapes": {
+    "observation.images.image": [
+      1,
+      3,
+      224,
+      224
+    ],
+    "observation.images.image2": [
+      1,
+      3,
+      224,
+      224
+    ],
+    "observation.state": [
+      1,
+      8
+    ]
+  },
+  "camera_count": 2,
+  "policy_resize_setting": [
+    224,
+    224
+  ],
+  "action_shape": [
+    1,
+    7,
+    7
+  ],
+  "chunk_size": 7,
+  "action_dim": 7,
+  "denoising_steps": 4,
+  "world_model_loaded": false,
+  "omitted_training_tensor_count": 744,
+  "load_seconds_including_downloads": 37.35133907300769,
+  "load_and_warmup_peak_allocated_gib": 4.6495232582092285,
+  "peak_allocated_gib": 4.6495232582092285,
+  "peak_reserved_gib": 4.734375,
+  "mean_ms": 142.1710249996977,
+  "p50_ms": 142.07290500053205,
+  "p95_ms": 149.6084458049154,
+  "min_ms": 134.01110398990568,
+  "max_ms": 150.87970600870904,
+  "batch_calls_per_s": 7.033782024165095,
+  "chunks_per_s": 7.033782024165095,
+  "action_vectors_per_s": 49.23647416915567,
+  "latencies_ms": [
+    134.01110398990568,
+    144.5234049897408,
+    150.87970600870904,
+    142.07290500053205,
+    139.3680050096009
+  ],
+  "software": {
+    "python": "3.12.15",
+    "platform": "Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "torch": "2.11.0",
+    "torchvision": "0.26.0",
+    "lerobot": "0.6.1",
+    "transformers": "5.5.4",
+    "safetensors": "0.8.0",
+    "huggingface-hub": "1.33.0"
+  },
+  "audited_lerobot_commit": "f9e9d739ea7055b282ea1b165e8785412a674693",
+  "measurement": "CPU observations through preprocessing, fresh chunk prediction, postprocessing, CPU actions",
+  "limitations": [
+    "Synthetic inputs: no task-success or accuracy measurement.",
+    "Native workloads differ; this is not an architecture-only comparison.",
+    "Amortized action throughput is not the closed-loop control frequency.",
+    "CUDA allocator memory excludes driver, display and other-process memory.",
+    "Policy checkpoints are pinned; upstream backbone/tokenizer dependencies use their repository defaults."
+  ]
+}

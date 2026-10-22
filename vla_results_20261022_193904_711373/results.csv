@@ -1,0 +1,2 @@
+model,status,checkpoint,gpu,batch_size,camera_count,chunk_size,action_dim,denoising_steps,mean_ms,p50_ms,p95_ms,batch_calls_per_s,chunks_per_s,action_vectors_per_s,peak_allocated_gib,peak_reserved_gib,error
+vla_jepa,ok,lerobot/VLA-JEPA-LIBERO,NVIDIA GeForce RTX 4080 SUPER,1,2,7,7,4,142.1710249996977,142.07290500053205,149.6084458049154,7.033782024165095,7.033782024165095,49.23647416915567,4.6495232582092285,4.734375,

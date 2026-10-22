@@ -1,0 +1,5 @@
+{
+  "model": "vla_jepa",
+  "status": "error",
+  "error": "RuntimeError: Checkpoint does not fully match the inference policy; refusing to benchmark partially initialized weights. Missing: []; unexpected: ['model.qwen.model.model.language_model.embed_tokens.weight']"
+}

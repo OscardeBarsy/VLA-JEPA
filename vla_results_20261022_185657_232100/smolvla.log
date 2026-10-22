@@ -1,0 +1,10 @@
+Loading lerobot/smolvla_base (5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6) on CPU first.
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights:   0%|          | 1/489 [00:00<00:49,  9.84it/s]Loading weights:  38%|███▊      | 186/489 [00:00<00:00, 1080.80it/s]Loading weights:  78%|███████▊  | 381/489 [00:00<00:00, 1462.81it/s]Loading weights: 100%|██████████| 489/489 [00:00<00:00, 1313.14it/s]
+Reducing the number of VLM layers to 16 ...
+Warming up: 5 fresh chunks
+Measured 20/50 chunks
+Measured 40/50 chunks
